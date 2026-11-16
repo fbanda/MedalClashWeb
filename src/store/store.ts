@@ -131,7 +131,7 @@ export const useStore = create<StoreInterface>()(persist((set, getState) => ({
       searchByText: false,
       searchByType: false,
       filterInputValue: "",
-      searchBySet: "",
+      searchBySet: "ALL",
       currentPage: 1,
       cardType: DEFAULT_CARD_TYPE,
       isAdvancedFiltersOpen: false,
@@ -176,9 +176,7 @@ export const useStore = create<StoreInterface>()(persist((set, getState) => ({
         const state = getState();
         const card = dataSet.find(c => c.cardId === cardId);
         const cardExists = state.deck?.cards.find(c => c.id === cardId);
-        const cardExistsInSideDeck = state.deck?.sideCards.find(c => c.id === cardId);
         if (cardExists && cardExists.amount >= MAX_CARDS_IN_DECK) return;
-        if (cardExistsInSideDeck && (cardExists?.amount ?? 0) + cardExistsInSideDeck.amount >= MAX_CARDS_IN_DECK) return;
 
         const isError = card ? !isValidMedalRequirements(card.medalRequirements, state.medalsColor) : false;
 
@@ -197,6 +195,11 @@ export const useStore = create<StoreInterface>()(persist((set, getState) => ({
             }
           })
         }
+
+        const cardExistsInSideDeck = state.deck?.sideCards.find(c => c.id === cardId);
+        if (cardExistsInSideDeck && (cardExists?.amount ?? 0) + cardExistsInSideDeck.amount >= MAX_CARDS_IN_DECK) {
+          state.removeCardFromSideDeck(cardId);
+        };
       },
       removeCardFromDeck: (cardId: string) => {
         const state = getState();
@@ -221,9 +224,7 @@ export const useStore = create<StoreInterface>()(persist((set, getState) => ({
         const state = getState();
         const card = dataSet.find(c => c.cardId === cardId);
         const cardExists = state.deck?.sideCards.find(c => c.id === cardId);
-        const cardExistsInMainDeck = state.deck?.cards.find(c => c.id === cardId);
         if (cardExists && cardExists.amount >= MAX_CARDS_IN_DECK) return;
-        if (cardExistsInMainDeck && (cardExists?.amount ?? 0) + cardExistsInMainDeck.amount >= (MAX_CARDS_IN_DECK)) return;
 
         const isError = card ? !isValidMedalRequirements(card.medalRequirements, state.medalsColor) : false;
 
@@ -241,6 +242,11 @@ export const useStore = create<StoreInterface>()(persist((set, getState) => ({
               sideCards: [...state.deck?.sideCards ?? [], {id: cardId, amount: 1, isError: isError}]
             }
           })
+        }
+
+        const cardExistsInMainDeck = state.deck?.cards.find(c => c.id === cardId);
+        if (cardExistsInMainDeck && (cardExists?.amount ?? 0) + cardExistsInMainDeck.amount >= (MAX_CARDS_IN_DECK)) {
+          state.removeCardFromDeck(cardId);
         }
       },
       removeCardFromSideDeck: (cardId: string) => {

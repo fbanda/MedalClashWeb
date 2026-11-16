@@ -134,6 +134,28 @@ export const ResultsSection = () => {
                   className={"grid gap-4 grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 content-center my-6"}>
                 {displayData.map((card, index) => (
                     <div key={index} className={"group relative"}>
+                      {((card.cardType === "Leader" || card.cardType === "Medal") &&
+                      <div className={"z-10"}>
+                        {((store.deck.leader === card.cardId ||
+                        store.deck.medalLvl1 === card.cardId ||
+                        store.deck.medalLvl2 === card.cardId ||
+                        store.deck.medalLvl3 === card.cardId) &&
+                        <div className={"absolute top-[35px] right-[5px]"}>
+                          <Hexagon text="✓"/>
+                        </div>)}
+                      </div>)}
+                      {(card.cardType !== "Leader" && card.cardType !== "Medal" &&
+                      <div className={"z-10"}>
+                        {((store.deck.cards.find(item => item.id === card.cardId)?.amount || 0) +
+                        (store.deck.sideCards.find(item => item.id === card.cardId)?.amount || 0) > 0 &&
+                        <div className={"absolute top-[35px] right-[5px]"}>
+                          <Hexagon text={store.deck.cards.find(item => item.id === card.cardId)?.amount || 0}/>
+                        </div>)}
+                        {((store.deck.sideCards.find(item => item.id === card.cardId)?.amount || 0) > 0 &&
+                        <div className={"absolute top-[75px] right-[5px]"}>
+                          <Hexagon text={store.deck.sideCards.find(item => item.id === card.cardId)?.amount || 0}/>
+                        </div>)}
+                      </div>)}
                       <div className={"z-10 md:opacity-0 md:group-hover:opacity-100"}>
                         <div className={"absolute bottom-[45px] left-[5px]"}>
                           <Hexagon isBtn text={<PlusIcon/>} onClick={() => {

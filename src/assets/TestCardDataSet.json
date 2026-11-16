@@ -575,7 +575,8 @@
         "list": [
           "When playing a card by effect, you don't pay its {MC}Main Cost or {TC}Trigger Cost.",
           "You choose what card to play when the skill is confirmed to be played and resolving. If your opponent wants to cancel the play of this skill, they won't know what you intend to play.",
-          "The effect to move the played card to the bottom of your deck will wait until the card leaves the field. Even if the card that granted the effect leaves, and even if the played card loses its skills, the effect will remain.",
+          "The effect to move the played card to the bottom of your deck will wait until the card leaves your field. Even if the card that granted the effect leaves, and even if the played card loses its skills, the effect will remain.",
+          "If you attempt to play the returned card as a Medapart, it will go to the bottom of your deck. This is because playing a card requires it to go to the transport zone, and that counts as it leaving your field.",
           "\"Then, when...\" denotes a delayed trigger. This is an effect that does nothing when the skill is played. Instead, it sets up a triggered skill for later. This skill is not a skill of the card, so it will trigger even if the card loses its skills.",
           "The skill that destroys your card when you pass the turn will only trigger once. If your card is not destroyed, it won't trigger again in a future turn."
         ]
@@ -9116,7 +9117,8 @@
         "list": [
           "When playing a card by effect, you don't pay its {MC}Main Cost or {TC}Trigger Cost.",
           "You choose what card to play when the skill is confirmed to be played and resolving. If your opponent wants to cancel the play of this skill, they won't know what you intend to play.",
-          "The effect to move the played card to the bottom of your deck will wait until the card leaves the field. Even if the card that granted the effect leaves, and even if the played card loses its skills, the effect will remain."
+          "The effect to move the played card to the bottom of your deck will wait until the card leaves your field. Even if the card that granted the effect leaves, and even if the played card loses its skills, the effect will remain.",
+          "If you attempt to play the returned card as a Medapart, it will go to the bottom of your deck. This is because playing a card requires it to go to the transport zone, and that counts as it leaving your field."
         ]
       },
       {
@@ -11204,7 +11206,8 @@
           "This skill triggers when your Leader is damaged by any player, by robattle or by effect (including to pay skill costs). It won't trigger when you damaged your Leader after it attacks.",
           "When playing a card by effect, you don't pay its {MC}Main Cost or {TC}Trigger Cost.",
           "You choose what card to play when the skill is confirmed to be played and resolving. If your opponent wants to cancel the play of this skill, they won't know what you intend to play.",
-          "The effect to move the played card to the bottom of your deck will wait until the card leaves the field. Even if the card that granted the effect leaves, and even if the played card loses its skills, the effect will remain.",
+          "The effect to move the played card to the bottom of your deck will wait until the card leaves your field. Even if the card that granted the effect leaves, and even if the played card loses its skills, the effect will remain.",
+          "If you attempt to play the returned card as a Medapart, it will go to the bottom of your deck. This is because playing a card requires it to go to the transport zone, and that counts as it leaving your field.",
           "\"Then, when...\" denotes a delayed trigger. This is an effect that does nothing when the skill is played. Instead, it sets up a triggered skill for later. This skill is not a skill of the card, so it will trigger even if the card loses its skills.",
           "The skill that destroys your card when you pass the turn will only trigger once. If your card is not destroyed, it won't trigger again in a future turn."
         ]
