@@ -4718,7 +4718,7 @@
     "medapartCost": 2,
     "medapartName": "Cowgirl",
     "medapartType": "Head",
-    "medapartText": "When equipped {F}Female/[Zodiac] Medabot attacks, heal a damage from your Leader.",
+    "medapartText": "When equipped {F}Female/[Zodiac] Medabot attacks ► Heal a damage from your Leader.",
     "set": "#1 Core Adventure",
     "collectorNumber": "075",
     "tokens": [],
