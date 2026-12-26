@@ -251,7 +251,7 @@ export const DeckBuilder = () => {
     let newDeckList = "";
     const curDate = String(new Date().getTime());
 
-    if (deckList && store.deck.id) {
+    if (deckList) {
       const deckListObj = JSON.parse(deckList);
       deckListObj[store.deck.id] = jsonData;
       newDeckList = JSON.stringify(deckListObj);

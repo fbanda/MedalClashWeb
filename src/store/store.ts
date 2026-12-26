@@ -118,7 +118,7 @@ const deckName = "NewDeck__" + getCurrentFormattedDate();
 export const useStore = create<StoreInterface>()(persist((set, getState) => ({
       deck: {
         name: deckName,
-        id: "",
+        id: new Date().getTime().toString(),
         leader: "",
         medalLvl1: "",
         medalLvl2: "",
