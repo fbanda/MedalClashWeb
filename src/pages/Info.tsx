@@ -43,6 +43,51 @@ export const Info = () => {
             If you don't want to start deck building from scratch, try the following decks or use them as inspiration to start editing:
           </p>
         </div>
+        
+        <Collapse
+            styles={{ header: { backgroundColor: '#fff', borderRadius: "8px 8px 0 0", }}}
+            onChange={() => {}}
+            items={[{
+              key: '1',
+              label: '#1 Core Adventure - Winning decks',
+              children:
+                  <div>
+                    <div className={"justify-center flex items-center mb-2"}>
+                      <img src={"https://fbanda.github.io/Arena-MedabotsCard/Assets/Icons/RB.png"} className={"w-[16px] h-[16px]"}/>
+                      <img src={"https://fbanda.github.io/Arena-MedabotsCard/Assets/Icons/RY.png"} className={"w-[16px] h-[16px]"}/>
+                      <img src={"https://fbanda.github.io/Arena-MedabotsCard/Assets/Icons/RB.png"} className={"w-[16px] h-[16px]"}/>
+                      <p className={"mx-2 font-bold"}>
+                        🏆 Banda - Medaparts
+                      </p>
+                      <Link className={"underline"} to={"/loadDeck?leader=1911&medalLvl1=1192&medalLvl2=1213&medalLvl3=1199&deck=1048x3,1049x2,1050x3,1051x2,1053x3,1056x1,1058x3,1059x2,1064x3,1095x2,1104x1,1107x3,1132x3,1134x3,1168x3,1169x3&sideDeck="} target={"_blank"}>
+                        <LinkIcon/>
+                      </Link>
+                    </div>
+                    <div className={"justify-center flex items-center mb-2"}>
+                      <img src={"https://fbanda.github.io/Arena-MedabotsCard/Assets/Icons/RG.png"} className={"w-[16px] h-[16px]"}/>
+                      <img src={"https://fbanda.github.io/Arena-MedabotsCard/Assets/Icons/RG.png"} className={"w-[16px] h-[16px]"}/>
+                      <img src={"https://fbanda.github.io/Arena-MedabotsCard/Assets/Icons/RR.png"} className={"w-[16px] h-[16px]"}/>
+                      <p className={"mx-2 font-bold"}>
+                        🥈 Canchita - Greatmotha Combo
+                      </p>
+                      <Link className={"underline"} to={"/loadDeck?leader=1907&medalLvl1=1202&medalLvl2=1203&medalLvl3=1183&deck=1002x3,1011x3,1013x1,1014x3,1019x3,1070x3,1075x2,1080x1,1085x3,1091x3,1144x3,1146x1,1174x2,1175x3,1217x1,1143x2,1083x2,1001x3&sideDeck="} target={"_blank"}>
+                        <LinkIcon/>
+                      </Link>
+                    </div>
+                    <div className={"justify-center flex items-center mb-2"}>
+                      <img src={"https://fbanda.github.io/Arena-MedabotsCard/Assets/Icons/RP.png"} className={"w-[16px] h-[16px]"}/>
+                      <img src={"https://fbanda.github.io/Arena-MedabotsCard/Assets/Icons/RY.png"} className={"w-[16px] h-[16px]"}/>
+                      <img src={"https://fbanda.github.io/Arena-MedabotsCard/Assets/Icons/RP.png"} className={"w-[16px] h-[16px]"}/>
+                      <p className={"mx-2 font-bold"}>
+                        🥈 DiegoK - Rubberobo Scrap
+                      </p>
+                      <Link className={"underline"} to={"/loadDeck?leader=1907&medalLvl1=1184&medalLvl2=1213&medalLvl3=1191&deck=1025x3,1030x1,1031x3,1034x3,1038x1,1040x1,1044x3,1096x3,1104x1,1106x3,1108x3,1109x1,1115x2,1125x3,1126x3,1127x2,1128x1,1170x3&sideDeck="} target={"_blank"}>
+                        <LinkIcon/>
+                      </Link>
+                    </div>
+                  </div>
+            }]}
+        />
         <Collapse
             styles={{ header: { backgroundColor: '#fff', borderRadius: "8px 8px 0 0", }}}
             onChange={() => {}}
